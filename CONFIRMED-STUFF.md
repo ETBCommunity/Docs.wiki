@@ -21,12 +21,13 @@ Welcome to the Confirmed Stuff page! This is a long list of everything confirmed
 * Player Progression
 * Missions/Quests
 * Secret Endings
-* Level 0 Expansion
+
+* Level 37 Expansion
 * Non-Backrooms liminal spaces
 
 ## 🥈 Confirmed by admins
+* Level 0 Expansion
 * Level 2 Expansion
-* Level 37 Expansion
 * Level Fun Expansion
 
 ## 🥉 Confirmed but unlikely
