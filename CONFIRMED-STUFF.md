@@ -16,11 +16,13 @@ Welcome to the Confirmed Stuff page! This is a long list of everything confirmed
 * Level 0.1 - "The Danger Zone"
 * Level 0.2 - "Remodeled Mess"
 * Level 6.1 - "The Snackrooms"
+* Level -33.5 ([es](https://backrooms.fandom.com/es/wiki/Nivel_-33.5)) - "Flotadores"
 * Level 974 - "Kitty's House"
 * Player Progression
 * Missions/Quests
 * Secret Endings
 * Level 0 Expansion
+* Non-Backrooms liminal spaces
 
 ## 🥈 Confirmed by admins
 * Level 2 Expansion
@@ -84,6 +86,7 @@ Here's some important stuff already in the game. This is useful if you're thinki
 * Level 7 - "Thalassophobia"
 * Level 8 - "Cave System"
 * Level 9 - "Darkened Suburbs"
+* Level 10 - "The Bumper Crop"
 * Level 37 - "Sublimity/Poolrooms"
 * Level 94 - "Motion"
 * Level 188 - "The Windows"
