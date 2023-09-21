@@ -11,7 +11,7 @@ Breaking a minor rule would most likely result in a verbal warning or a low leve
 If you break a rule most of the time you will be given a warning. These are internal documentation but most of the time you can ask a staff member to see it
 
 ### Timeouts
-Timeouts are like mutes but are only used by Auto Mod or if Relaxy is having issues 
+Timeouts are like mutes but are only used by Auto Mod or if Relaxy is having issues. This term can be used in the spot of mutes too!
 
 ### Mutes
 If you break a more major rule or continue to break a minor rule you get a mute ranging from a 5 minutes to forever.
@@ -72,11 +72,11 @@ Below you can find the punishment list. Everything is organized by bullet points
 - 2nd Offense - 7d Mute
 *note: Saying kys jokingly is fine as long you’re not being rude*
 
-**Death Wishes**
+### Death Wishes
 *ex: "i hope you die in a fire" *
-*Note: Threatening death upon someone else is NOT the same as wishing death upon someone.*
 - 1st Offense - Tier2 Warn + 3h Mute
 - 2nd Offense - 1d Mute
+*Note: Threatening death upon someone else is NOT the same as wishing death upon someone.*
 
 ### Doxxing
 *ex: stating someones full name, address, school, any personal information*
@@ -122,4 +122,10 @@ Below you can find the punishment list. Everything is organized by bullet points
 - 1st Offense - Tier1 Warn
 - 2nd Offense - Tier2 Warn
 - 3rd Offense - Tier3 Warn
+
+### Toxic
+*ex: Being rude to people for no reason*
+- 1st Offense - Verbal Warning
+- 2nd Offense - 1d Mute
+- 3rd Offense - Tier2 Warning + 2d mute
   
