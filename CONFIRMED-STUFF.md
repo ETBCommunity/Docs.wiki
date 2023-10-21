@@ -16,12 +16,15 @@ Welcome to the Confirmed Stuff page! This is a long list of everything confirmed
 * Level 0.1 - "The Danger Zone"
 * Level 0.2 - "Remodeled Mess"
 * Level 6.1 - "The Snackrooms"
+* Level 55.1
 * Level -33.5 ([es](https://backrooms.fandom.com/es/wiki/Nivel_-33.5)) - "Flotadores"
 * Level 974 - "Kitty's House"
+* Level Fun+
 * Player Progression
 * Missions/Quests
 * Secret Endings
-
+* Partypoopers
+* Bone Thieves 
 * Level 37 Expansion
 * Non-Backrooms liminal spaces
 
@@ -67,7 +70,6 @@ Posting any of the listed ideas, levels, entities, or items will result in a pun
 
 ### 🦋 Entities
 * Entity 7 (Jerry)
-* Partypoopers
 
 ### 🔫 Items
 * Guns
