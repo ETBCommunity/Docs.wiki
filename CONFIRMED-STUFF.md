@@ -27,6 +27,7 @@ Welcome to the Confirmed Stuff page! This is a long list of everything confirmed
 * Bone Thieves 
 * Level 37 Expansion
 * Non-Backrooms liminal spaces
+* Party Hosts
 
 ## 🥈 Confirmed by admins
 * Level 0 Expansion
