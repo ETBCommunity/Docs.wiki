@@ -26,6 +26,7 @@ Welcome to the Confirmed Stuff page! This is a long list of everything confirmed
 * Partypoopers
 * Bone Thieves 
 * Level 37 Expansion
+* Level 37 (Frozen)
 * Non-Backrooms liminal spaces
 * Party Hosts
 
