@@ -1,6 +1,8 @@
 # 📋 Confirmed Stuff
 Welcome to the Confirmed Stuff page! This is a long list of everything confirmed to come to the game and some important blacklisted ideas or some important stuff already added to the game. If there's an error in this post please open an issue or ping Giuca002 in the confirmed stuff post.
 
+**This page is not official in anyway besides it being used as a guide for people making suggestions. DO NOT Leave a bad review on the game if something from this list is wrong or does not get added to the game. Situations like that could result in this page being shutdown. Don't ruin it for everyone.**
+
 ## ⏰ Coming Soon (Maybe next update)
 * Procedural Generation
 * Level Editor
