@@ -3,7 +3,7 @@ This is the home of everything related to suggestions and some game help related
 
 ## Important Suggestions Pages
 - For a list of Confirmed/Blacklisted stuff click [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/CONFIRMED-STUFF).
-- Official suggestion guidelines can be found here [Coming soon!]
+- Official suggestion guidelines can be [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/Suggestion-Guidelines)
 
 - Templates for Level suggestions can be found [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/Level-Suggestion-Template)
 - Templates for Entity suggestions can be found [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/Entity-Suggestion-Template)
