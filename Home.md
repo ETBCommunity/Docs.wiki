@@ -5,10 +5,10 @@ This is the home of everything related to suggestions and some game help related
 - For a list of Confirmed/Blacklisted stuff click [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/CONFIRMED-STUFF).
 - Official suggestion guidelines can be found here [Coming soon!]
 
-- Templates for Level suggestions can be found here [Coming soon!]
-- Templates for Entity suggestions can be found here [Coming soon!]
-- Templates for Item suggestions can be found here [Coming soon!]
-- Templates for general revamps can be found here [Coming soon!]
+- Templates for Level suggestions can be found [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/Level-Suggestion-Template)
+- Templates for Entity suggestions can be found [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/Entity-Suggestion-Template)
+- Templates for Item suggestions can be found [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/Item-Suggestion-Template)
+- Templates for general revamps can be found [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/General-Revamps-Template)
 
 ## Game Support
 - Need help with Escape The Backrooms on Linux? Click [here](https://github.com/Giuca002/EscapeTheBackroomsDocs/wiki/How-to-use-Linux-with-Escape-The-Backrooms) for a detailed guide from an experienced Escape The Backrooms Linux user!
