@@ -1,9 +1,9 @@
-# 📋 Confirmed Stuff
-Welcome to the Confirmed Stuff page! This is a long list of everything confirmed to come to the game and some important blacklisted ideas or some important stuff already added to the game. If there's an error in this post please open an issue or ping Giuca002 in the confirmed stuff post.
+# 📋 Feature List
+Welcome to the community Feature List page! This is a long list of everything confirmed to come to the game and some important blacklisted ideas or some important stuff already added to the game. If there's an error in this post please open an issue or ping Giuca002 in the confirmed stuff post.
 
 **This page is not official in anyway besides it being used as a guide for people making suggestions. DO NOT Leave a bad review on the game if something from this list is wrong or does not get added to the game. Situations like that could result in this page being shutdown. Don't ruin it for everyone.**
 
-## ⏰ Coming Soon (Maybe next update)
+## ⏰ Coming Soon (Maybe next update or in later ones)
 * Procedural Generation
 * Level Editor
 * Steam Workshop
@@ -15,22 +15,12 @@ Welcome to the Confirmed Stuff page! This is a long list of everything confirmed
 
 
 ## 🎖️ Confirmed by Fancy
-* Level 0.1 - "The Danger Zone"
-* Level 0.2 - "Remodeled Mess"
-* Level 6.1 - "The Snackrooms"
-* Level 55.1
-* Level -33.5 ([es](https://backrooms.fandom.com/es/wiki/Nivel_-33.5)) - "Flotadores"
 * Level 974 - "Kitty's House"
-* Level Fun+
 * Player Progression
 * Missions/Quests
-* Secret Endings
-* Partypoopers
-* Bone Thieves 
+* Secret Endings 
 * Level 37 Expansion
-* Level 37 (Frozen)
 * Non-Backrooms liminal spaces
-* Party Hosts
 
 ## 🥈 Confirmed by admins
 * Level 0 Expansion
@@ -83,27 +73,38 @@ Posting any of the listed ideas, levels, entities, or items will result in a pun
 Here's some important stuff already in the game. This is useful if you're thinking about getting the game.
 ### 📦 Levels
 * Level 0 - "Tutorial Level"
-* Level 0.11 - "Water Damage"
+  - Level 0.1 - "The Danger Zone"
+  - Level 0.11 - "Water Damage"
+  - Level 0.2 - "Remodeled Mess"
+  - Level 0.3 - "The Icy Rooms"
+  - Manila Room 
 * Level 1 - "Habitable Zone"
 * Level 2 - "Pipe Dreams"
 * Level 3 - "Electric Station"
 * Level 4 - "Abandoned Office"
 * Level 5 - "The Hotel"
 * Level 6 - "Lights Out"
+  - Level 6.1 - "The Snack Rooms"
 * Level 7 - "Thalassophobia"
 * Level 8 - "Cave System"
 * Level 9 - "Darkened Suburbs"
 * Level 10 - "The Bumper Crop"
 * Level 37 - "Sublimity/Poolrooms"
+  - Level 37 - Christmas Frozen Version 
+  - Level 37.2 - "Dark Poolrooms"
+  - Level -33.5? - "Floaters"
+* Level 55.1 - "Tunnel Level"
+* Level 52 - "The School Halls"
 * Level 94 - "Motion"
 * Level 188 - "The Windows"
 * Level 3999 - "The Neon Paradise"
 * Level 9223372036854775807 - "Memories"
 * Level Fun - "=)"
+  - Level Fun+
 * Level The End
 * Level The Hub
 * Level ! - "Run For Your Life!"
-* Manila Room 
+  - Level !-! - "Hotel Chase"
 ### 🦋 Entities
 * Howler
 * Skin Stealer
@@ -117,3 +118,6 @@ Here's some important stuff already in the game. This is useful if you're thinki
 * Wretch
 * Neighborhood Watch
 * Faceling (Hostile)
+* Bone Thiefs
+* Partypoopers
+* Party Hosts
