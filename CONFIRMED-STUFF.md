@@ -115,9 +115,14 @@ Here's some important stuff already in the game. This is useful if you're thinki
 * Party Goer
 * Animations
 * Level 94 King
+* Scratcher/Librarian 
 * Wretch
 * Neighborhood Watch
 * Faceling (Hostile)
 * Bone Thiefs
 * Partypoopers
 * Party Hosts
+* Clumps
+* Aranea Membri
+* Windows
+* Hydrolitous Plague
