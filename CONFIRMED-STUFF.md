@@ -19,12 +19,9 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Player Progression
 * Missions/Quests
 * Secret Endings 
-* Level 37 Expansion
-* Non-Backrooms liminal spaces
 * Level You Cheated
 
 ## 🥈 Confirmed by admins
-* Level 0 Expansion
 * Level 2 Expansion
 * Level Fun Expansion
 
@@ -60,7 +57,6 @@ Posting any of the listed ideas, levels, entities, or items will result in a pun
 
 ### 📦 Levels
 * Level Ohi0 [Do not suggest]
-* Level 777 (Wikidot) [Do not suggest]
 
 ### 🦋 Entities
 * Entity 7 (Jerry)
