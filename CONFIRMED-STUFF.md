@@ -4,22 +4,24 @@ Welcome to the community Feature List page! This is a long list of everything co
 **This page is not official in anyway besides it being used as a guide for people making suggestions. DO NOT Leave a bad review on the game if something from this list is wrong or does not get added to the game. Situations like that could result in this page being shutdown. Don't ruin it for everyone.**
 
 ## ⏰ Coming Soon (Maybe next update or in later ones)
-* Procedural Generation
 * Level Editor
 * Steam Workshop
 * Hide and Seek Gamemode
 * Punching/Stunning People (Hide and Seek)
 * Confection (Zombies/Infection) Gamemode
-* Better Player Model
 * Level Selector (The Hub button in main menu)
-
 
 ## 🎖️ Confirmed by Fancy
 * Level 974 - "Kitty's House"
+* The Thing on Level 7
+* The End Expansion
 * Player Progression
 * Missions/Quests
 * Secret Endings 
 * Level You Cheated
+* Better Player Model
+* New Item Models
+* New 3rd person animations
 
 ## 🥈 Confirmed by admins
 * Level 2 Expansion
@@ -30,6 +32,9 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Drink Mixing
 * Interactive NPCS   
 
+## ❌ Confirmed to **NOT** be added in the near future
+* Procedural Generation
+
 ## 💻 Platform Support
 Below are some support platforms you can play Escape The Backrooms with.
 ### 🎮 Already Added
@@ -39,7 +44,7 @@ Below are some support platforms you can play Escape The Backrooms with.
 * Linux (Proton/GE Proton)
 * Steam Deck
 * Virtual Reality
-### 🏗️ Coming Soon
+### 🏗️ Coming Soon (Update 5)
 * Console Releases
 ### ❌ Blacklisted
 * Mobile Phones
