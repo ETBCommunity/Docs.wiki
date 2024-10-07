@@ -17,7 +17,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * The End Expansion
 * Player Progression
 * Missions/Quests
-* Secret Endings 
+* Non-Linear Level Progression
 * Level You Cheated
 * Better Player Model
 * New Item Models
