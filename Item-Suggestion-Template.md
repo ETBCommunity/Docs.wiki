@@ -1,7 +1,10 @@
 Should you want to make an item suggestion in the Official Fancy's Backrooms Discord you will be required to follow this template. This small page will include some tips and tricks for making item suggestions and will be updated whenever I find more information on how to make good level suggestions...
 
 ## Suggestion Tips For Items
-- Coming Soon
+- Don't make the item overpowered, consider the **duping** glitch that remains in the game. 
+- Preferably can be used in multiple levels, and is unique for a mechanic or two. 
+- Don't make it have the ability to kill an entity, this will probably never be added. 
+- "Troll" items that kill you or your teammates or some negative effect are not meant to be common, unless it's a feature for a level.
 
 ## Item Template
 ```
