@@ -44,9 +44,10 @@ Below are some support platforms you can play Escape The Backrooms with.
 * Linux (Proton/GE Proton)
 * MacOS (Whiskey)
 * Steam Deck
-* Virtual Reality
 ### 🏗️ Coming Soon (Update 5)
 * Console Releases
+### Temporarily Disabled
+* Virtual Reality
 ### ❌ Blacklisted
 * Mobile Phones
 
