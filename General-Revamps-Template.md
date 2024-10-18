@@ -2,6 +2,9 @@ Should you want to make a suggestion for general revamps in the Official Fancy's
 
 ## Suggestion Tips For General Revamps
 - Try to sample parts of the template from the other template types...
+- Mixing templates helps a lot, make your own kind of template essentially.
+- Revamping multiple things? Try including everything in one suggestion, with all of them linked. 94 now has animations during the day, and the flare gun you can get can distract them at night.(Obviously, explain more thoroughly, this is an example.)
+- Graphic overhauls would have to be preferably described from the perspective of the player. Examples would make a lot of help, and if you want different settings for graphics, make sure it's not just adding x.
 
 ## General Revamps Template
 ```
