@@ -1,7 +1,10 @@
 Should you want to make an entity suggestion in the Official Fancy's Backrooms Discord you will be required to follow this template. This small page will include some tips and tricks for making entity suggestions and will be updated whenever I find more information on how to make good entity suggestions...
 
 ## Suggestion Tips For Entity
-- Coming Soon
+- Make sure the Entity is appropriate. No one wants a stinking woman in the backrooms. 
+- The Entity exits elsewhere, not just made up.
+- Unique mechanics/AI, not just maul and kill type of entity.
+- It is reasonable to survive said entity. One gimmick in AI to prevent an easy death is recommended, which is mostly to hide.
 
 ## Item Template
 ```
