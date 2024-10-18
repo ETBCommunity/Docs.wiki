@@ -25,7 +25,7 @@ We are not going to be sifting through 300 messages.
 - "remake [X]" -> brief or no description
 - custom things that do not even appear in the lore / made-up stuff
 - % chance for [X] to happen
-- level you cheated (we do not reward cheaters with a custom level)
+- level you cheated(already confirmed)
 - bring it onto [platform]
 - vr (already added :o )
 - wiki copypastes
