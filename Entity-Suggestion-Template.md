@@ -2,7 +2,7 @@ Should you want to make an entity suggestion in the Official Fancy's Backrooms D
 
 ## Suggestion Tips For Entity
 - Make sure the Entity is appropriate. No one wants a stinking woman in the backrooms. 
-- The Entity exits elsewhere, not just made up.
+- The Entity exits elsewhere, not just made up(exception : suggestion is good quality)
 - Unique mechanics/AI, not just maul and kill type of entity.
 - It is reasonable to survive said entity. One gimmick in AI to prevent an easy death is recommended, which is mostly to hide.
 
