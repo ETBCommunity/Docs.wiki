@@ -28,4 +28,4 @@ Short 3-5 sentence introduction and short description of the level idea. You can
 2-3 sentence conclusion here.
 ```
 
-Include a map of the potential level layout here. And other images of the level. You can update older posts to follow this post but I will not delete them unless they are very out of date.
+Include a map of the potential level layout here. And other images of the level if possible. You can update older posts to follow this post but I will not delete them unless they are very out of date.
