@@ -1,7 +1,9 @@
 Should you want to make a level suggestion in the Official Fancy's Backrooms Discord you will be required to follow this template. This small page will include some tips and tricks for making level suggestions and will be updated whenever I find more information on how to make good level suggestions...
 
 ## Suggestion Tips For Levels
-- Coming Soon
+- Focus on gameplay more then description, making one sentence for gameplay isn't going to be enough. 
+- Make it unique, instead of just "find the exit". And if that is the case for just "find the exit" then you must provide a high quality description/image to heavily increase your chance to be accepted.
+- If it is already suggested, don't suggest it, but rather suggest it in that suggestion. Basically, post your suggestion in the other level suggestion that is yours. 
 
 ## Level Template
 ```
