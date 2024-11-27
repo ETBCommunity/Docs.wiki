@@ -22,6 +22,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Better Player Model
 * New Item Models
 * New 3rd person animations
+* Grassrooms Expansion
 
 ## 🥈 Confirmed by admins
 * Level 2 Expansion
