@@ -12,16 +12,16 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Level Selector (The Hub button in main menu)
 
 ## 🎖️ Confirmed by Fancy
-* Level 974 - "Kitty's House"
-* The Thing on Level 7
-* The End Expansion
 * Player Progression
 * Missions/Quests
 * Non-Linear Level Progression
 * Level You Cheated
-* Better Player Model
-* New Item Models
+* New item models
 * New 3rd person animations
+* The End Rework
+* The Thing on Level 7
+* Level 974 - "Kitty's House"
+* Better Player Model
 * Grassrooms "Expansion" (probably a separate level)
 
 ## 🥈 Confirmed by admins
