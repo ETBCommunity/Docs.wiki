@@ -80,7 +80,6 @@ Here's some important stuff already in the game. This is useful if you're thinki
   - Level 0.1 - "The Danger Zone"
   - Level 0.11 - "Water Damage"
   - Level 0.2 - "Remodeled Mess"
-  - Level 0.3 - "The Icy Rooms"
   - Manila Room 
 * Level 1 - "Habitable Zone"
 * Level 2 - "Pipe Dreams"
@@ -98,6 +97,7 @@ Here's some important stuff already in the game. This is useful if you're thinki
   - Level 37.2 - "Dark Poolrooms"
   - Level -33.5? - "Floaters"
 * Level 55.1 - "Tunnel Level"
+  - Level 0.3 - "The Icy Rooms"
 * Level 52 - "The School Halls"
 * Level 94 - "Motion"
 * Level 188 - "The Windows"
