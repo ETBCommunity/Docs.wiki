@@ -15,12 +15,15 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Player Progression
 * Missions/Quests
 * Non-Linear Level Progression
-* Level You Cheated
+  - 4 new endings
+* New levels
+  - Level "You Cheated"
+  - Level 974
+  - 3 or 4 unannounced
 * New item models
 * New 3rd person animations
 * The End Rework
 * The Thing on Level 7
-* Level 974 - "Kitty's House"
 * Better Player Model
 * Grassrooms "Expansion" (probably a separate level)
 
