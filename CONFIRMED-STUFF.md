@@ -28,13 +28,13 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Grassrooms "Expansion" (probably a separate level)
 
 ## 🥈 Confirmed by admins
+* Some levels are going to get small additions, for example The End
 * Level 2 Expansion (Old info)
-* Level Fun Expansion (Old info)
 
 ## 🥉 Confirmed but unlikely
 * Level 0.M - "McDonald's"
 * Drink Mixing
-* Interactive NPCS   
+* Interactive NPCS
 
 ## ❌ Confirmed to **NOT** be added in the near future
 * Procedural Generation
