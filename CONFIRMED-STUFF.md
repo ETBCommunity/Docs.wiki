@@ -21,7 +21,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Death slides
 
 ## 🥈 Confirmed by admins
-* Some levels are going to get small additions, for example The End.
+* Some levels are going to get small additions.
 
 ## ⏰ Confirmed a long time ago
 * Level Editor
