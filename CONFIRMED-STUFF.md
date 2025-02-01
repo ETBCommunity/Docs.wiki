@@ -22,7 +22,6 @@ Welcome to the community Feature List page! This is a long list of everything co
 
 ## 🥈 Confirmed by admins
 * Some levels are going to get small additions, for example The End.
-* Level Selector (The Hub button in main menu)
 
 ## ⏰ Confirmed a long time ago
 * Level Editor
