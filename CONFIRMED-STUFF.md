@@ -56,17 +56,17 @@ Below are some support platforms you can play Escape The Backrooms with.
 * Mobile Phones
 
 ## 🗑️ Blacklisted
-Posting any of the listed ideas, levels, entities, or items will result in a punishment and your post being taken down
+Suggesting any of the listed ideas, levels, entities, or items will result in a punishment and your post being taken down
 
 ### 💭 Ideas
 * Sexual Activities
 * Colored Suits
 * Cosmetics
 * Name Tags (Above the head)
-* Gambling [Do not suggest]
+* Gambling
 
 ### 📦 Levels
-* Level Ohi0 [Do not suggest]
+* Level Ohi0
 
 ### 🦋 Entities
 * Entity 7 (Jerry)
