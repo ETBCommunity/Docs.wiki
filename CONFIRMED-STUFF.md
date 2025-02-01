@@ -22,14 +22,14 @@ Welcome to the community Feature List page! This is a long list of everything co
   - 3 unannounced
 * New item models
 * New 3rd person animations
-* The End Rework
+* The End refresh
 * The Thing on Level 7
 * Better Player Model
 * Grassrooms "Expansion" (probably a separate level)
 
 ## 🥈 Confirmed by admins
-* Level 2 Expansion
-* Level Fun Expansion
+* Level 2 Expansion (Old)
+* Level Fun Expansion (Old)
 
 ## 🥉 Confirmed but unlikely
 * Level 0.M - "McDonald's"
