@@ -6,13 +6,13 @@ Welcome to the community Feature List page! This is a long list of everything co
 ## 🎖️ Confirmed by Fancy
 * Player Progression
 * Missions/Quests
-* Non-Linear Level Progression
-  - 4 new endings
 * New item models
 * New 3rd person animations
 * Small additions to The End
 * The Thing on Level 7
 * Better Player Model
+* Non-Linear Level Progression
+  - 4 new endings
 * New levels
   - Level "You Cheated"
   - Level 974
