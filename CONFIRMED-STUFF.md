@@ -8,15 +8,15 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Missions/Quests
 * Non-Linear Level Progression
   - 4 new endings
-* New levels
-  - Level "You Cheated"
-  - Level 974
-  - 3 unannounced
 * New item models
 * New 3rd person animations
 * Small additions to The End
 * The Thing on Level 7
 * Better Player Model
+* New levels
+  - Level "You Cheated"
+  - Level 974
+  - 3 unannounced
 * Grassrooms
 * Death slides
 
