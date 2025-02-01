@@ -22,7 +22,7 @@ Welcome to the community Feature List page! This is a long list of everything co
   - 3 unannounced
 * New item models
 * New 3rd person animations
-* The End refresh
+* Small additions to The End
 * The Thing on Level 7
 * Better Player Model
 * Grassrooms "Expansion" (probably a separate level)
