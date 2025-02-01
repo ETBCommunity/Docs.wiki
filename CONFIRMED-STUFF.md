@@ -16,7 +16,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * New levels
   - Level "You Cheated"
   - Level 974
-  - 3 unannounced
+  - 3 more unannounced
 * Grassrooms
 * Death slides
 
