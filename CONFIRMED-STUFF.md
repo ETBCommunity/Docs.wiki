@@ -28,8 +28,8 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Grassrooms "Expansion" (probably a separate level)
 
 ## 🥈 Confirmed by admins
-* Level 2 Expansion (Old)
-* Level Fun Expansion (Old)
+* Level 2 Expansion (Old info)
+* Level Fun Expansion (Old info)
 
 ## 🥉 Confirmed but unlikely
 * Level 0.M - "McDonald's"
