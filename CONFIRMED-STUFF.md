@@ -21,7 +21,6 @@ Welcome to the community Feature List page! This is a long list of everything co
 
 ## 🥈 Confirmed by admins
 * Some levels are going to get small additions, for example The End
-* Level 2 Expansion (Old info)
 
 ## ⏰ Confirmed a long time ago
 * Level Selector (The Hub button in main menu)
@@ -30,6 +29,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Hide and Seek Gamemode
 * Punching/Stunning People (Hide and Seek)
 * Confection (Zombies/Infection) Gamemode
+* Level 2 Expansion
 
 ## 🥉 Confirmed but unlikely
 * Level 0.M - "McDonald's"
