@@ -1,15 +1,7 @@
 # 📋 Feature List
-Welcome to the community Feature List page! This is a long list of everything confirmed to come to the game and some important blacklisted ideas or some important stuff already added to the game. If there's an error in this post please open an issue or ping Reokin in the confirmed stuff post.
+Welcome to the community Feature List page! This is a long list of everything confirmed to come to the game and some important blacklisted ideas or some important stuff already added to the game. If there's an error in this post please open an issue or ping `@reokin.` in the confirmed stuff post.
 
-**This page is not official in anyway besides it being used as a guide for people making suggestions. DO NOT Leave a bad review on the game if something from this list is wrong or does not get added to the game. Situations like that could result in this page being shutdown. Don't ruin it for everyone.**
-
-## ⏰ Coming Soon (Maybe next update or in later ones)
-* Level Editor
-* Steam Workshop
-* Hide and Seek Gamemode
-* Punching/Stunning People (Hide and Seek)
-* Confection (Zombies/Infection) Gamemode
-* Level Selector (The Hub button in main menu)
+**This page is not official in anyway besides it being used as a guide for people making suggestions. DO NOT leave a bad review on the game if something from this list is wrong or does not get added to the game. Situations like that could result in this page being shutdown. Don't ruin it for everyone.**
 
 ## 🎖️ Confirmed by Fancy
 * Player Progression
@@ -31,6 +23,14 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Some levels are going to get small additions, for example The End
 * Level 2 Expansion (Old info)
 
+## ⏰ Confirmed a long time ago
+* Level Selector (The Hub button in main menu)
+* Level Editor
+* Steam Workshop
+* Hide and Seek Gamemode
+* Punching/Stunning People (Hide and Seek)
+* Confection (Zombies/Infection) Gamemode
+
 ## 🥉 Confirmed but unlikely
 * Level 0.M - "McDonald's"
 * Drink Mixing
@@ -50,11 +50,10 @@ Below are some support platforms you can play Escape The Backrooms with.
 * Steam Deck
 ### 🏗️ Coming Soon (Update 5)
 * Console Releases
-### Temporarily Disabled
+### ⏰ Temporarily Disabled
 * Virtual Reality
 ### ❌ Blacklisted
 * Mobile Phones
-
 
 ## 🗑️ Blacklisted
 Posting any of the listed ideas, levels, entities, or items will result in a punishment and your post being taken down
