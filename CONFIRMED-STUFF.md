@@ -19,6 +19,7 @@ Welcome to the community Feature List page! This is a long list of everything co
   - 3 more unannounced
 * Grassrooms
 * Death slides
+* New Smiler animations
 
 ## 🥈 Confirmed by admins
 * Some levels are going to get small additions.
