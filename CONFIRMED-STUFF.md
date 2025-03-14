@@ -50,7 +50,9 @@ Below are some support platforms you can play Escape The Backrooms with.
 * MacOS (Whiskey)
 * Steam Deck
 ### 🏗️ Coming Soon (Update 5)
-* Console Releases
+* Playstation 5
+* Xbox Series X
+* Xbox Series S
 ### ⏰ Temporarily Disabled
 * Virtual Reality
 ### ❌ Blacklisted
