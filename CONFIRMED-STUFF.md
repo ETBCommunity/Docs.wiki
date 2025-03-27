@@ -33,7 +33,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Confection (Zombies/Infection) Gamemode
 * Level 2 Expansion
 
-## 🥉 Confirmed but unlikely
+## 🥉 Mentioned by Fancy or staff, but unlikely
 * Level 0.M - "McDonald's"
 * Drink Mixing
 * Interactive NPCS
