@@ -9,6 +9,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * New item models
 * New 3rd person animations
 * Small additions to The End
+* Some levels are going to get small additions.
 * The Thing on Level 7
 * Better Player Model
 * Non-Linear Level Progression
@@ -22,7 +23,7 @@ Welcome to the community Feature List page! This is a long list of everything co
 * New Smiler animations
 
 ## 🥈 Confirmed by admins
-* Some levels are going to get small additions.
+* None
 
 ## ⏰ Confirmed a long time ago
 * Level Editor
