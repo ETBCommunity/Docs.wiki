@@ -7,7 +7,7 @@
 
 4. You area able to post a suggestion once every 24 hours, make it worth reading.
 
-5. Format it well, no one is going to be reading a wall of text.
+5. Format it well, no one is going to be reading a wall of text. Refer to the official [Discord formatting guide](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline) for more information.
 
 6. Do not talk in the suggestion unless it's to improve the original concept.
 We are not going to be sifting through 300 messages.
