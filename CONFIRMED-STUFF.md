@@ -12,6 +12,8 @@ Welcome to the community Feature List page! This is a long list of everything co
 * Some levels are going to get small additions.
 * The Thing on Level 7
 * Better Player Model
+* Roots entity
+* Knife item
 * Non-Linear Level Progression
   - 4 new endings
 * New levels
