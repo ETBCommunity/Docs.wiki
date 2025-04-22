@@ -23,6 +23,7 @@ Welcome to the community Feature List page! This is a long list of everything co
   - 2 more unannounced
 * Death slides
 * New Smiler animations
+* New liminal spaces
 
 ## 🥈 Confirmed by admins
 * None
