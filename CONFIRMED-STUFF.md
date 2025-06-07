@@ -3,6 +3,8 @@ Welcome to the community Feature List page! This is a long list of everything co
 
 **This page is not official in anyway besides it being used as a guide for people making suggestions. DO NOT leave a bad review on the game if something from this list is wrong or does not get added to the game. Situations like that could result in this page being shutdown. Don't ruin it for everyone.**
 
+# Confirmed doesn't mean it's going to be added in the next update!
+
 ## 🎖️ Confirmed by Fancy
 * Player Progression
 * Missions/Quests
